@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroRun X1 - The Shoe That Controls Your Mind</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.3em;
+            opacity: 0.9;
+        }
+
+        .product-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 20px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .product-image {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+            border-radius: 15px;
+            padding: 40px;
+            min-height: 400px;
+        }
+
+        .shoe-placeholder {
+            width: 300px;
+            height: 200px;
+            background: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4em;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .product-details h2 {
+            font-size: 2.5em;
+            color: #764ba2;
+            margin-bottom: 20px;
+        }
+
+        .features {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .features li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+            font-size: 1.1em;
+        }
+
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.3em;
+        }
+
+        .price {
+            font-size: 2.5em;
+            color: #f5576c;
+            font-weight: bold;
+            margin: 30px 0;
+        }
+
+        .buy-button {
+            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border: none;
+            padding: 20px 60px;
+            font-size: 1.5em;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 5px 15px rgba(245, 87, 108, 0.4);
+            text-decoration: none;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        .buy-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(245, 87, 108, 0.6);
+        }
+
+        .testimonials {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 20px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            color: #764ba2;
+            font-size: 2em;
+            margin-bottom: 30px;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .testimonial {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .testimonial p {
+            font-style: italic;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .testimonial .author {
+            font-weight: bold;
+            text-align: right;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .product-section {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧠 NeuroRun X1 🏃‍♂️</h1>
+            <p>The World's First Mind-Controlled Running Shoe</p>
+        </header>
+
+        <section class="product-section">
+            <div class="product-image">
+                <div class="shoe-placeholder">
+                    👟
+                </div>
+            </div>
+
+            <div class="product-details">
+                <h2>Take Control of Your Fitness</h2>
+                <p style="font-size: 1.2em; margin-bottom: 20px;">
+                    Tired of lacking motivation? The NeuroRun X1 uses advanced neural-link technology 
+                    to directly interface with your brain and FORCE you to run. No excuses, no laziness—just pure running!
+                </p>
+
+                <ul class="features">
+                    <li>Direct Neural Interface Technology™</li>
+                    <li>Forced Running Mode (No Opt-Out)</li>
+                    <li>Brain-to-Shoe Latency: < 1ms</li>
+                    <li>Auto-Adjusting Speed Based on Willpower</li>
+                    <li>Built-in Motivation Override System</li>
+                    <li>Waterproof & Sweat-Proof Electronics</li>
+                    <li>24/7 Brain Monitoring Included</li>
+                </ul>
+
+                <div class="price">$999.99</div>
+
+                <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="buy-button">
+                    BUY NOW - TAKE CONTROL! 🛒
+                </a>
+
+                <p style="margin-top: 20px; font-size: 0.9em; color: #666;">
+                    *Warning: Once activated, the NeuroRun X1 cannot be removed. Side effects may include 
+                    uncontrollable urge to run marathons, sudden interest in jogging at 3 AM, and existential dread.
+                </p>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"I tried to take them off but my legs just kept running! I've completed 47 marathons this week. Help."</p>
+                    <div class="author">- Sarah M., Trapped Runner</div>
+                </div>
+
+                <div class="testimonial">
+                    <p>"The neural link is so strong, I dream about running. I haven't slept in 3 days because my brain won't stop sending running commands."</p>
+                    <div class="author">- Mike T., Exhausted Customer</div>
+                </div>
+
+                <div class="testimonial">
+                    <p>"Best purchase ever! I wanted to watch Netflix but instead ran to Canada. My feet hurt but my mind is free... wait, no it's not."</p>
+                    <div class="author">- Jessica L., Involuntary Athlete</div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 NeuroRun Technologies | Not Responsible for Loss of Free Will</p>
+            <p style="margin-top: 10px; font-size: 0.8em;">Disclaimer: This product does not actually exist. Please don't sue us.</p>
+        </footer>
+    </div>
+</body>
+</html>
